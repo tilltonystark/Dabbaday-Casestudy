@@ -1,0 +1,77 @@
+/* Every value in the app. Nothing is typed anywhere else. Same names in light and dark, so a thing keeps its job at night. */
+@font-face { font-family: Newsreader; src: url(fonts/newsreader-latin-opsz-normal.woff2) format('woff2'); font-weight: 200 800; font-display: block; }
+@font-face { font-family: Inter; src: url(fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: block; }
+:root {
+  color-scheme: light;
+  --page: #FBF5EA; /* the page */
+  --sheet: #FBF5EA; /* slides up over the page */
+  --scrim: rgba(29,23,19,.5); /* behind it */
+  --bar: #F2EADB; /* bottom bar */
+  --table: #CBD6B4; /* the table food sits on */
+  --counter: #B4C297; /* kitchen counter */
+  --ink: #1D1713; /* words */
+  --quiet: #5C5751; /* second words */
+  --action: #8A2A1F; /* the one main button */
+  --on-action: #FFF6E8; /* words on it */
+  --accent: #8A2A1F; /* a meal that moved, chosen tab, Skip */
+  --surface: #E6DDCC; /* quiet button, marked days */
+  --lift: #E6DDCC; /* quiet button on a sheet */
+  --pill: #FBF5EA; /* Skip, on the table */
+  --day: #AFC08C; /* a meal that is coming */
+  --drain: #EBC9B4; /* time left to undo */
+  --pill2: #F6EFE2; /* the empty part of that button on a card */
+  --strip: #2B201A; /* the message after a change */
+  --on-strip: #FBF5EA; /* words on it */
+
+  --title: 500 40px/44px Newsreader, serif;
+  --dish: 500 24px/28px Newsreader, serif;
+  --strong: 600 16px/24px Inter, sans-serif;
+  --body: 400 16px/24px Inter, sans-serif;
+  --small-strong: 600 14px/20px Inter, sans-serif;
+  --small: 400 14px/20px Inter, sans-serif;
+
+  --tiny: 600 12px/16px Inter, sans-serif;
+
+  --title-track: -.015em; --dish-track: -.005em;
+
+  --edge: 20px; --gap: 8px; --section: 32px;
+  --tap: 48px; --main: 56px; --round: 28px;
+
+  --press: 120ms; --quick: 180ms; --arrive: 280ms; --leave: 200ms; --row: 30ms; --moment: 520ms;
+  --ease-arrive: cubic-bezier(.23, 1, .32, 1);
+  --ease-move: cubic-bezier(.645, .045, .355, 1);
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+  --page: #1C1718;
+  --sheet: #292122;
+  --scrim: rgba(8,5,6,.62);
+  --bar: #141010;
+  --table: #2C3126;
+  --counter: #21251D;
+  --ink: #F6E9DA;
+  --quiet: #C9B8AE;
+  --action: #B5432F;
+  --on-action: #FFF6E8;
+  --accent: #F2A08E;
+  --surface: #3C2F31;
+  --lift: #433738;
+  --pill: #3E4635;
+  --day: #4D5A3F;
+  --drain: #6B3F38;
+  --pill2: #332A2B;
+  --strip: #453638;
+  --on-strip: #F6E9DA;
+}
+
+/* Second type option, Apple's own typeface at Apple's own sizes. The phone sets the letter spacing itself. */
+[data-type='sf'] {
+  --title: 700 34px/40px -apple-system, 'SF Pro Display', system-ui, sans-serif;
+  --dish: 600 22px/28px -apple-system, 'SF Pro Display', system-ui, sans-serif;
+  --strong: 600 17px/24px -apple-system, 'SF Pro Text', system-ui, sans-serif;
+  --body: 400 17px/24px -apple-system, 'SF Pro Text', system-ui, sans-serif;
+  --small-strong: 600 15px/20px -apple-system, 'SF Pro Text', system-ui, sans-serif;
+  --small: 400 15px/20px -apple-system, 'SF Pro Text', system-ui, sans-serif;
+  --tiny: 600 12px/16px -apple-system, 'SF Pro Text', system-ui, sans-serif;
+  --title-track: 0; --dish-track: 0;
+}
