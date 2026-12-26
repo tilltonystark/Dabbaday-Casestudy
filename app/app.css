@@ -28,7 +28,7 @@ h2, .d { font: var(--dish); letter-spacing: var(--dish-track); }
 /* BUTTONS */
 .main, .calm, .soft { display: block; width: 100%; text-align: center; font: var(--strong); transition: transform var(--press) var(--ease-arrive); }
 .main, .calm { height: var(--main); border-radius: var(--round); }
-.main { background: var(--action); color: var(--on-action); } .calm { background: var(--surface); }
+.main { background: var(--action); color: var(--on-action); } .calm { background: var(--second); }
 .soft { position: relative; overflow: hidden; width: 140px; height: var(--tap); border-radius: 24px; background: var(--pill); color: var(--accent); } .soft.undo { color: var(--ink); }
 .main:active, .calm:active, .soft:active { transform: scale(.96); }
 .stack > * + * { margin-top: var(--gap); }
@@ -86,7 +86,7 @@ h2, .d { font: var(--dish); letter-spacing: var(--dish-track); }
 .sheet::before { content: ''; position: absolute; top: 12px; left: 50%; margin-left: -20px; width: 40px; height: 5px; border-radius: 3px; background: var(--quiet); }
 .sheet::after { content: ''; position: absolute; inset: 100% 0 auto; height: 200px; background: inherit; }
 .sheet .pic { height: 190px; margin: 8px calc(var(--edge) * -1); overflow: hidden; } .sheet .pic svg { width: 100%; height: 100%; }
-.sheet .calm, .sheet .soft { background: var(--lift); } .sheet p { margin-top: 8px; } .sheet .h, .sheet p, .page h1, .step h1, .step p, .lead, .plainrow { text-wrap: balance; }
+.sheet .soft { background: var(--second); } .sheet p { margin-top: 8px; } .sheet .h, .sheet p, .page h1, .step h1, .step p, .lead, .plainrow { text-wrap: balance; }
 
 /* FLYING PLATE */
 .fly { position: absolute; inset: 0; z-index: 5; pointer-events: none; overflow: hidden; } .fly div { position: absolute; width: 100%; height: 100%; } .fly > div { will-change: transform; }
@@ -103,14 +103,14 @@ h2, .d { font: var(--dish); letter-spacing: var(--dish-track); }
 
 /* small plates in lists, day sheet, places at the table */
 .spot.mini { width: 52px; height: 52px; } .swap { display: block; }
-.sheet .line { min-height: 76px; padding: 8px 0; } .sheet .told { min-height: 24px; } .sheet .words p { margin: 0; } .sheet .h { min-height: 88px; } .sheet .h.one { min-height: 0; } .sheet .soft { width: 104px; }
+.sheet .line { min-height: 76px; padding: 8px 0; } .sheet .told { min-height: 24px; } .sheet .words p { margin: 0; } .sheet .h { min-height: 88px; } .sheet .h.one { min-height: 0; } @media (max-width: 389px) { .sheet .h.one.mid { min-height: 80px; } } .sheet .soft { width: 104px; }
 .day b.small { font: var(--tiny); }
 .main[disabled] { opacity: .45; }
-.asks { margin: 20px 12px 0; padding: 20px 16px; border-radius: 24px; background: var(--bar); }
+.asks { margin: 20px 12px 0; padding: 20px 16px; border-radius: 24px; background: var(--card); }
 .credit { display: flex; align-items: center; gap: 14px; margin: 16px var(--edge) 0; } .credit .n { flex: none; min-width: 48px; height: 48px; border-radius: 24px; background: var(--day); display: grid; place-items: center; font: var(--strong); padding: 0 8px; }
 /* the minute to undo: the fill drains to the left while the time counts down */
 .count { position: relative; overflow: hidden; isolation: isolate; font-variant-numeric: tabular-nums; } .count:not(.link):is(.soft, .calm, .wskip, .acts button) { display: flex; align-items: center; justify-content: center; gap: 6px; } .count.link { overflow: visible; } .count.link .drain { display: none; } .count.link .swap { display: inline-block; margin-right: 4px; }
-.drain { position: absolute; inset: 0; z-index: -1; background: var(--drain); transform-origin: 0 50%; transition: transform 200ms linear; } .count time { font: inherit; opacity: 1; } .sheet .count, .asks .count { background: var(--pill2); }
+.drain { position: absolute; inset: 0; z-index: -1; background: var(--drain); transform-origin: 0 50%; transition: transform 200ms linear; } .count time { font: inherit; opacity: 1; } .sheet .count, .asks .count { background: var(--pill2); } .calm.count, .sheet .calm.count, .asks .calm.count { background: var(--second); } .calm .drain { background: var(--second-drain); }
 .support { width: 48px; height: 48px; margin: -8px -10px -8px 0; display: grid; place-items: center; color: var(--ink); } .support svg { width: 28px; height: 28px; }
 .sheet .pic.give { height: 220px; background: var(--table); margin: 16px calc(var(--edge) * -1); } .heart { opacity: 0; transform-box: fill-box; transform-origin: center; } .glad { opacity: 0; }
 .sheet .two { min-height: 48px; } .sheet .mid { text-align: center; }

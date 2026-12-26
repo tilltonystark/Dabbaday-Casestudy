@@ -173,7 +173,7 @@ const HEART = (x, y, s, cls) => `<g transform="translate(${x} ${y}) scale(${s})"
 const GIVE = () => svg('0 0 390 220', street() + `<g class="food">${dabba(112, 84, .46, 2)}</g><g class="giver">${l('M-150 76 H4', '#A33A2A', 23)}${fist(94, 76, .46, { sleeve: '#A33A2A', cuff: '#E0A68A' })}</g>` + HEART(152, 48, 1.7, 'h1') + HEART(180, 24, .85, 'h2') + HEART(124, 26, .7, 'h3'));
 const COST = (k) => `Your ${low[k]} is already being prepared. If you cancel now, we’ll give it to someone in need.`;
 function askGive(n, k) {
-  sheet(`<h2 class="h mid"><span class="swap" id="gt">It’s too late<br>for a credit</span></h2><p class="two mid"><span class="swap" id="gp">${COST(k)}</span></p><div class="pic give">${GIVE()}</div><div class="stack"><button class="main" data-do="gave" data-n="${n}" data-k="${k}"><span class="swap" id="g1">Cancel my ${low[k]}</span></button><button class="calm" data-do="shut" id="g2b" data-n="${n}" data-k="${k}" data-undo="g${ID(n, k)}"><span class="swap" id="g2">Keep my ${low[k]}</span></button></div>`, 'Too late for a credit');
+  sheet(`<h2 class="h one mid"><span class="swap" id="gt">It’s too late for a credit</span></h2><p class="two mid"><span class="swap" id="gp">${COST(k)}</span></p><div class="pic give">${GIVE()}</div><div class="stack"><button class="main" data-do="gave" data-n="${n}" data-k="${k}"><span class="swap" id="g1">Cancel my ${low[k]}</span></button><button class="calm" data-do="shut" id="g2b" data-n="${n}" data-k="${k}" data-undo="g${ID(n, k)}"><span class="swap" id="g2">Keep my ${low[k]}</span></button></div>`, 'Too late for a credit');
 }
 let carry = [];
 const behind = (n, k) => { if (DAY[st.at] && k === 'L') meals(); else { $$(`#meals [data-spot="${ID(n, k)}"]`).forEach((s) => s.classList.toggle('gone', fate(n, k) !== 'coming')); refresh(); } };
@@ -186,12 +186,12 @@ function giveAway(n, k) {
   go1('.arms', [{ transform: 'none' }, { transform: 'translate(-5px, -5px)' }], { duration: 420, delay: 180, easing: soft1 });
   go1('.glad', [{ opacity: 0 }, { opacity: 1 }], { duration: 160, delay: 640 }); go1('.plainface', [{ opacity: 1 }, { opacity: 0 }], { duration: 160, delay: 640 });
   [['.h1', 760], ['.h2', 900], ['.h3', 1010]].forEach(([s, delay]) => go1(s, [{ transform: 'translateY(26px) scale(0)', opacity: 0 }, { transform: 'translateY(-3px) scale(1.18)', opacity: 1, offset: .6 }, { transform: 'none', opacity: 1 }], { duration: 520, delay, easing: 'cubic-bezier(.23, 1, .32, 1)' }));
-  swap($('#gt'), 'Thank you,<br>Sumit'); swap($('#gp'), `Your ${low[k]} is cancelled. We’ll give it to someone in need.`); swap($('#g1'), 'Done'); swap($('#g2'), 'Undo');
+  swap($('#gt'), 'Thank you, Sumit'); swap($('#gp'), `Your ${low[k]} is cancelled. We’ll give it to someone in need.`); swap($('#g1'), 'Done'); swap($('#g2'), 'Undo');
   $('#sheet .main').dataset.do = 'shut'; $('#g2b').dataset.do = 'took'; behind(n, k); plan(); profile(); count();
 }
 function takeBack(n, k) {
   drop('g' + ID(n, k)); given.delete(ID(n, k)); count(); behind(n, k); plan(); profile(); if (!$('#sheet').classList.contains('on') || !$('#gt')) return;
-  carry.forEach((a) => a.reverse()); swap($('#gt'), 'It’s too late<br>for a credit'); swap($('#gp'), COST(k)); swap($('#g1'), `Cancel my ${low[k]}`); swap($('#g2'), `Keep my ${low[k]}`); $('#sheet .main').dataset.do = 'gave'; $('#g2b').dataset.do = 'shut';
+  carry.forEach((a) => a.reverse()); swap($('#gt'), 'It’s too late for a credit'); swap($('#gp'), COST(k)); swap($('#g1'), `Cancel my ${low[k]}`); swap($('#g2'), `Keep my ${low[k]}`); $('#sheet .main').dataset.do = 'gave'; $('#g2b').dataset.do = 'shut';
 }
 const CAME = { L: ['12:52', '12:51', '12:44', '12:55', '12:47', '12:50', '12:48'], D: ['7:49', '7:58', '7:46', '7:53', '7:51', '7:57', '7:52'] };
 const record = { skipped: () => 'Skipped, 1 credit', held: () => 'On hold, not sent', given: () => 'Cancelled, donated', coming: (n, k) => `Came at ${came(n, k)} pm` };

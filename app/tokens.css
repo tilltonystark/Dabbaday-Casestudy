@@ -16,7 +16,10 @@
   --on-action: #FFF6E8; /* words on it */
   --accent: #8A2A1F; /* a meal that moved, chosen tab, Skip */
   --surface: #E6DDCC; /* quiet button, marked days */
-  --lift: #E6DDCC; /* quiet button on a sheet */
+  --lift: #E6DDCC; /* quiet button on the widget */
+  --second: #F0EAE0; /* second button, on a sheet or a card */
+  --second-drain: #F2DCCF; /* time left to undo on it */
+  --card: #FDFBF6; /* a card on the page */
   --pill: #FBF5EA; /* Skip, on the table */
   --day: #AFC08C; /* a meal that is coming */
   --drain: #EBC9B4; /* time left to undo */
@@ -58,6 +61,9 @@
   --accent: #F2A08E;
   --surface: #3C2F31;
   --lift: #433738;
+  --second: #433738;
+  --second-drain: #6B3F38;
+  --card: #141010;
   --pill: #3E4635;
   --day: #4D5A3F;
   --drain: #6B3F38;
