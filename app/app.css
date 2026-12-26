@@ -17,7 +17,7 @@ svg { display: block; overflow: visible; }
 .tab { position: absolute; inset: 0 0 80px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; padding-bottom: 32px; }
 .tab::-webkit-scrollbar { display: none; }
 .head { padding: 66px var(--edge) 24px; }
-.over { display: flex; align-items: flex-start; justify-content: space-between; color: var(--quiet); gap: 12px; min-height: 28px; }
+.over { display: flex; align-items: center; justify-content: space-between; color: var(--quiet); gap: 12px; } .over h1 { color: var(--ink); } .over .link { margin-top: 0; }
 h1, .h { font: var(--title); letter-spacing: var(--title-track); }
 h2, .d { font: var(--dish); letter-spacing: var(--dish-track); }
 .b { font: var(--strong); } .q { color: var(--quiet); } .s { font: var(--small); }
@@ -111,7 +111,7 @@ h2, .d { font: var(--dish); letter-spacing: var(--dish-track); }
 /* the minute to undo: the fill drains to the left while the time counts down */
 .count { position: relative; overflow: hidden; isolation: isolate; font-variant-numeric: tabular-nums; } .count:not(.link):is(.soft, .calm, .wskip, .acts button) { display: flex; align-items: center; justify-content: center; gap: 6px; } .count.link { overflow: visible; } .count.link .drain { display: none; } .count.link .swap { display: inline-block; margin-right: 4px; }
 .drain { position: absolute; inset: 0; z-index: -1; background: var(--drain); transform-origin: 0 50%; transition: transform 200ms linear; } .count time { font: inherit; opacity: 1; } .sheet .count, .asks .count { background: var(--pill2); }
-.support { width: 48px; height: 48px; margin: -12px -10px -8px 0; display: grid; place-items: center; color: var(--ink); } .support svg { width: 28px; height: 28px; }
+.support { width: 48px; height: 48px; margin: -8px -10px -8px 0; display: grid; place-items: center; color: var(--ink); } .support svg { width: 28px; height: 28px; }
 .sheet .pic.give { height: 220px; background: var(--table); margin: 16px calc(var(--edge) * -1); } .heart { opacity: 0; transform-box: fill-box; transform-origin: center; } .glad { opacity: 0; }
-.sheet .two { min-height: 72px; }
+.sheet .two { min-height: 48px; } .sheet .mid { text-align: center; }
 .mini .ring circle { stroke-width: 6px; stroke-dasharray: .1 20.3; }

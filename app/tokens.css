@@ -9,6 +9,7 @@
   --bar: #F2EADB; /* bottom bar */
   --table: #CBD6B4; /* the table food sits on */
   --counter: #B4C297; /* kitchen counter */
+  --leaf1: #93AD76; --leaf2: #A3BB87; /* the tree on the street */
   --ink: #1D1713; /* words */
   --quiet: #5C5751; /* second words */
   --action: #8A2A1F; /* the one main button */
@@ -49,6 +50,7 @@
   --bar: #141010;
   --table: #2C3126;
   --counter: #21251D;
+  --leaf1: #3C4A30; --leaf2: #465638;
   --ink: #F6E9DA;
   --quiet: #C9B8AE;
   --action: #B5432F;
